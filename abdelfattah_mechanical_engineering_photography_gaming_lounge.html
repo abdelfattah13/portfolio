@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdelfattah — Mechanical Engineering, Photography &amp; Gaming Lounge</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-base font-bold tracking-tight text-white">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-400 text-slate-950 font-extrabold">A</span>
+        <span>Abdelfattah</span>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+        <a href="#about" class="transition hover:text-amber-400">About</a>
+        <a href="#showcase" class="transition hover:text-amber-400">Work &amp; Ventures</a>
+        <a href="#booking" class="transition hover:text-amber-400">Book / Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="openBookNav" type="button" class="hidden rounded-lg bg-amber-400 px-3.5 py-2 text-xs font-semibold text-slate-950 transition hover:bg-amber-300 sm:inline-flex items-center gap-1.5">
+          <i data-lucide="calendar" class="h-3.5 w-3.5"></i>
+          <span>Book a Session</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle menu" class="inline-flex items-center justify-center rounded-lg border border-slate-800 p-2 text-slate-300 hover:bg-slate-900 md:hidden">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-slate-800 bg-slate-950 px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-medium text-slate-300">
+        <a href="#about" class="rounded-lg px-2 py-1.5 hover:bg-slate-900">About</a>
+        <a href="#showcase" class="rounded-lg px-2 py-1.5 hover:bg-slate-900">Work &amp; Ventures</a>
+        <a href="#booking" class="rounded-lg px-2 py-1.5 hover:bg-slate-900">Book / Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b border-slate-800/80">
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(251,191,36,0.12),transparent_45%),radial-gradient(circle_at_bottom_left,rgba(56,189,248,0.10),transparent_45%)]"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <div class="max-w-3xl">
+          <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-slate-800 bg-slate-900/90 px-3 py-1 text-xs font-medium text-amber-300">
+            <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+            <span>Open-Source Portfolio &amp; Booking Template</span>
+          </div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl sm:leading-tight">
+            Mechanical Engineering, Event Photography &amp; Gaming Lounge.
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+            Hi, I&apos;m <strong class="text-white">Abdelfattah</strong> — a Mechanical Engineering student, event and graduation defense (<span class="italic">soutenance</span>) photographer, and founder of a local gaming lounge. This open-source site brings together my technical projects, creative coverage, and venue booking in one place.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#showcase" class="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-300">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="#booking" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:border-slate-500 hover:bg-slate-800">
+              <i data-lucide="camera" class="h-4 w-4 text-amber-400"></i>
+              <span>Request Event / Soutenance</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Pillars -->
+    <section id="about" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="mb-8">
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Three Pillars, One Craft</h2>
+        <p class="mt-2 text-sm text-slate-400 sm:text-base">Engineering precision, storytelling behind the lens, and community-driven gaming.</p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-sky-500/50">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400">
+            <i data-lucide="cog" class="h-5 w-5"></i>
+          </div>
+          <h3 class="text-lg font-semibold text-white">Mechanical Engineering</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Focused on CAD modeling, mechanical design, manufacturing processes, and practical problem-solving through hands-on student engineering projects.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-amber-400/50">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-400">
+            <i data-lucide="camera" class="h-5 w-5"></i>
+          </div>
+          <h3 class="text-lg font-semibold text-white">Events &amp; Soutenances</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Capturing key milestones — from university thesis defenses (<span class="italic">soutenances</span>) and academic ceremonies to private events and portraits.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:border-emerald-400/50">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-400/15 text-emerald-400">
+            <i data-lucide="gamepad-2" class="h-5 w-5"></i>
+          </div>
+          <h3 class="text-lg font-semibold text-white">Gaming Lounge</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Managing a local gaming lounge (<span class="italic">salle de jeux</span>) built for casual sessions, friendly tournaments, and a welcoming space for players.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Filterable Showcase -->
+    <section id="showcase" class="border-y border-slate-800/80 bg-slate-900/30 py-14">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Featured Work &amp; Services</h2>
+            <p class="mt-1.5 text-sm text-slate-400">Filter by discipline or click any card to inquire.</p>
+          </div>
+
+          <div id="filterGroup" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+            <button type="button" data-filter="all" class="filter-btn rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition">All</button>
+            <button type="button" data-filter="engineering" class="filter-btn rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-500">Engineering</button>
+            <button type="button" data-filter="photography" class="filter-btn rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-500">Photography</button>
+            <button type="button" data-filter="gaming" class="filter-btn rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-500">Gaming Lounge</button>
+          </div>
+        </div>
+
+        <div id="cardsGrid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- Booking / Contact Form -->
+    <section id="booking" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="grid gap-8 lg:grid-cols-5">
+        <div class="lg:col-span-2">
+          <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Book or Collaborate</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300">
+            Need photography coverage for your <strong class="text-white">soutenance</strong> or event, want to reserve a session at the <strong class="text-white">gaming lounge</strong>, or looking to collaborate on a <strong class="text-white">mechanical engineering</strong> project? Send a request below.
+          </p>
+
+          <div class="mt-6 space-y-3 text-sm text-slate-300">
+            <div class="flex items-center gap-3">
+              <span class="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900 text-amber-400">
+                <i data-lucide="map-pin" class="h-4 w-4"></i>
+              </span>
+              <span>Morocco</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900 text-amber-400">
+                <i data-lucide="github" class="h-4 w-4"></i>
+              </span>
+              <a href="https://github.com/abdelfattah13" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition">github.com/abdelfattah13</a>
+            </div>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 lg:col-span-3 space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="clientName" class="mb-1.5 block text-xs font-medium text-slate-300">Your Name</label>
+              <input id="clientName" type="text" required placeholder="e.g. Yassine" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none" />
+            </div>
+            <div>
+              <label for="clientEmail" class="mb-1.5 block text-xs font-medium text-slate-300">Email or Phone</label>
+              <input id="clientEmail" type="text" required placeholder="email@example.com" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="serviceType" class="mb-1.5 block text-xs font-medium text-slate-300">Service / Topic</label>
+              <select id="serviceType" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none">
+                <option value="Soutenance Photography">Soutenance Photography</option>
+                <option value="Event Photography">Event Photography</option>
+                <option value="Gaming Lounge Booking">Gaming Lounge Booking</option>
+                <option value="Mechanical Engineering Project">Mechanical Engineering Project</option>
+              </select>
+            </div>
+            <div>
+              <label for="eventDate" class="mb-1.5 block text-xs font-medium text-slate-300">Preferred Date</label>
+              <input id="eventDate" type="date" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="clientNotes" class="mb-1.5 block text-xs font-medium text-slate-300">Details</label>
+            <textarea id="clientNotes" rows="3" required placeholder="Tell me about your event, soutenance date, or project idea..." class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-300 sm:w-auto">
+            <i data-lucide="send" class="h-4 w-4"></i>
+            <span>Prepare Request</span>
+          </button>
+
+          <div id="formFeedback" class="hidden rounded-xl border border-emerald-500/40 bg-emerald-500/10 p-4 text-sm text-emerald-200"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    <p>&copy; 2026 Abdelfattah &middot; Open-source portfolio template (<a href="https://github.com/abdelfattah13/portfolio" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-amber-400">abdelfattah13/portfolio</a>)</p>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-lg rounded-2xl border border-slate-800 bg-slate-900 p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalBadge" class="inline-block rounded-full bg-amber-400/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300"></span>
+          <h3 id="modalTitle" class="mt-2 text-xl font-bold text-white"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close modal" class="rounded-lg border border-slate-800 p-1.5 text-slate-400 hover:bg-slate-800 hover:text-white">
+          <i data-lucide="x" class="h-4 w-4"></i>
+        </button>
+      </div>
+      <p id="modalDesc" class="mt-3 text-sm leading-relaxed text-slate-300"></p>
+      <div class="mt-6 flex justify-end gap-2">
+        <button id="modalBookBtn" type="button" class="rounded-xl bg-amber-400 px-4 py-2 text-xs font-semibold text-slate-950 hover:bg-amber-300">Book / Inquire</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ITEMS = [
+      {
+        id: 'eng-cad',
+        category: 'engineering',
+        badge: 'Mechanical Engineering',
+        service: 'Mechanical Engineering Project',
+        title: 'CAD & Mechanical Design Showcase',
+        summary: '3D assemblies, mechanism studies, and engineering drawings from coursework and personal prototypes.',
+        details: 'Replace this card with your own SolidWorks / CATIA / Fusion 360 renders, technical drawings, or final-year mechanical engineering project notes.',
+        gradient: 'from-sky-500/20 to-indigo-500/10',
+        icon: 'compass'
+      },
+      {
+        id: 'photo-soutenance',
+        category: 'photography',
+        badge: 'Photography',
+        service: 'Soutenance Photography',
+        title: 'Graduation Defenses (Soutenances)',
+        summary: 'Full coverage of presentation moments, jury feedback, diploma photos, and family portraits on campus.',
+        details: 'Includes arrival portraits, presentation shots, celebration moments, and edited high-resolution photos ready to share with family and LinkedIn.',
+        gradient: 'from-amber-400/20 to-orange-500/10',
+        icon: 'graduation-cap'
+      },
+      {
+        id: 'photo-events',
+        category: 'photography',
+        badge: 'Photography',
+        service: 'Event Photography',
+        title: 'Events & Private Celebrations',
+        summary: 'Dynamic event coverage capturing atmosphere, candid moments, and clean edited galleries.',
+        details: 'Available for student club events, workshops, ceremonies, and private gatherings. Add your own sample gallery links here.',
+        gradient: 'from-rose-500/20 to-amber-500/10',
+        icon: 'aperture'
+      },
+      {
+        id: 'gaming-lounge',
+        category: 'gaming',
+        badge: 'Gaming Lounge',
+        service: 'Gaming Lounge Booking',
+        title: 'Salle de Jeux — Sessions & Tournaments',
+        summary: 'Comfortable gaming setups for solo sessions, multiplayer nights, and local community tournaments.',
+        details: 'Customize this card with your lounge location, opening hours, console/PC stations, and upcoming tournament schedule.',
+        gradient: 'from-emerald-500/20 to-teal-500/10',
+        icon: 'gamepad-2'
+      }
+    ];
+
+    let activeFilter = 'all';
+    let selectedModalService = 'Soutenance Photography';
+
+    const cardsGrid = document.getElementById('cardsGrid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const detailModal = document.getElementById('detailModal');
+    const modalBadge = document.getElementById('modalBadge');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalBookBtn = document.getElementById('modalBookBtn');
+    const openBookNav = document.getElementById('openBookNav');
+    const bookingForm = document.getElementById('bookingForm');
+    const formFeedback = document.getElementById('formFeedback');
+    const serviceSelect = document.getElementById('serviceType');
+
+    function renderCards() {
+      const visible = activeFilter === 'all'
+        ? ITEMS
+        : ITEMS.filter((item) => item.category === activeFilter);
+
+      cardsGrid.innerHTML = visible.map((item) => `
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-5 transition hover:border-slate-600">
+          <div>
+            <div class="mb-4 flex h-32 items-center justify-center rounded-xl bg-gradient-to-br ${item.gradient} border border-slate-800/80">
+              <i data-lucide="${item.icon}" class="h-10 w-10 text-slate-200"></i>
+            </div>
+            <span class="inline-block rounded-full bg-slate-800 px-2.5 py-0.5 text-[11px] font-semibold text-amber-300">${item.badge}</span>
+            <h3 class="mt-2.5 text-lg font-bold text-white">${item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">${item.summary}</p>
+          </div>
+          <button type="button" data-item-id="${item.id}" class="open-detail-btn mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400 hover:text-amber-300">
+            <span>View Details</span>
+            <i data-lucide="chevron-right" class="h-3.5 w-3.5"></i>
+          </button>
+        </article>
+      `).join('');
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        filterButtons.forEach((b) => {
+          const active = b.dataset.filter === activeFilter;
+          b.className = active
+            ? 'filter-btn rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition'
+            : 'filter-btn rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-500';
+        });
+        renderCards();
+      });
+    });
+
+    cardsGrid.addEventListener('click', (e) => {
+      const btn = e.target.closest('.open-detail-btn');
+      if (!btn) return;
+      const item = ITEMS.find((x) => x.id === btn.dataset.itemId);
+      if (!item) return;
+      selectedModalService = item.service;
+      modalBadge.textContent = item.badge;
+      modalTitle.textContent = item.title;
+      modalDesc.textContent = item.details;
+      detailModal.classList.remove('hidden');
+      detailModal.classList.add('flex');
+    });
+
+    function closeModal() {
+      detailModal.classList.add('hidden');
+      detailModal.classList.remove('flex');
+    }
+
+    closeModalBtn.addEventListener('click', closeModal);
+    detailModal.addEventListener('click', (e) => {
+      if (e.target === detailModal) closeModal();
+    });
+
+    modalBookBtn.addEventListener('click', () => {
+      serviceSelect.value = selectedModalService;
+      closeModal();
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    openBookNav.addEventListener('click', () => {
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const contact = document.getElementById('clientEmail').value.trim();
+      const service = serviceSelect.value;
+      const date = document.getElementById('eventDate').value || 'Flexible date';
+
+      formFeedback.textContent = `Request prepared for ${name} (${contact}) — ${service} on ${date}. Connect your preferred email or WhatsApp link in index.html to receive submissions directly.`;
+      formFeedback.classList.remove('hidden');
+    });
+
+    renderCards();
+  </script>
+</body>
+</html>
